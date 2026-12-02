@@ -1,1 +1,0 @@
-# schneimic.github.io
